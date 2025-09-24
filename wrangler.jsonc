@@ -1,0 +1,9 @@
+{
+  "name": "cloudflare-imgbed",
+  "compatibility_date": "2025-06-05",
+  "main": "./_worker.js/index.js",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS"
+  }
+}
